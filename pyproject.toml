@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# PyPI name: check availability before publishing (pip install works locally either way).
+name = "pii-privacy-guard"
+version = "1.0.0"
+description = "Local PII/SPII/PHI/PCI scrubber + MCP server: placeholders or fake data before anything reaches an AI (Claude, ChatGPT, Gemini, Codex, Copilot)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2"]
+keywords = ["pii", "phi", "hipaa", "pci", "redaction", "mcp", "llm", "privacy", "agent-skills"]
+
+[project.optional-dependencies]
+office = ["python-docx", "openpyxl", "python-pptx"]
+pdf = ["pymupdf"]
+images = ["pillow", "pytesseract"]
+faces = ["opencv-python-headless"]
+all = ["python-docx", "openpyxl", "python-pptx", "pymupdf", "pillow", "pytesseract", "opencv-python-headless"]
+
+[project.scripts]
+pii-privacy-guard = "pii_scrub:main"
+pii-privacy-guard-mcp = "pii_mcp_server:main"
+
+[tool.setuptools]
+package-dir = { "" = "scripts" }
+py-modules = ["pii_scrub", "pii_media", "pii_mcp_server"]

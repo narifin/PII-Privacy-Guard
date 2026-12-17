@@ -1,0 +1,10 @@
+# Never commit real data or keys
+*.pii-key.json
+*.scrubbed.*
+*.restored.*
+pii_fields.txt
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/

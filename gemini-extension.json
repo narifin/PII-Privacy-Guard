@@ -1,0 +1,13 @@
+{
+  "name": "pii-privacy-guard",
+  "version": "1.0.0",
+  "description": "Keeps PII, SPII, PHI (HIPAA), and PCI card data out of Gemini: scrubs files locally into placeholders or fake data, asks before revealing anything.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "pii-privacy-guard": {
+      "command": "python3",
+      "args": ["${extensionPath}${/}scripts${/}pii_mcp_server.py"],
+      "cwd": "${extensionPath}"
+    }
+  }
+}
