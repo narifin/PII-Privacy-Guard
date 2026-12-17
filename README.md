@@ -1,8 +1,8 @@
-# pii-privacy-guard
+# PII-Privacy-Guard
 
 **Keep personal data out of AI assistants, without giving up the AI.**
 
-pii-privacy-guard finds personal and regulated data (**PII, SPII, PHI/HIPAA, and PCI card data**) in your files, replaces it **on your own computer** with placeholders like `[SSN_1]` or realistic fake data, and lets the AI work only on the cleaned copy. When the AI's draft is done, you put the real values back, locally.
+PII-Privacy-Guard finds personal and regulated data (**PII, SPII, PHI/HIPAA, and PCI card data**) in your files, replaces it **on your own computer** with placeholders like `[SSN_1]` or realistic fake data, and lets the AI work only on the cleaned copy. When the AI's draft is done, you put the real values back, locally.
 
 It ships as:
 - an **Agent Skill** (`SKILL.md`, open standard),
@@ -43,7 +43,7 @@ So it works with **Claude, ChatGPT, Gemini, OpenAI Codex, GitHub Copilot, Cursor
 
 ## What it is
 
-Once you paste or upload a file into an AI chat, the provider already has it. No prompt or setting can take it back. pii-privacy-guard solves this by working **before** upload:
+Once you paste or upload a file into an AI chat, the provider already has it. No prompt or setting can take it back. PII-Privacy-Guard solves this by working **before** upload:
 
 1. **Detect** personal data in the file: names, SSNs, dates of birth, card numbers, diagnoses, bank accounts, addresses, and more.
 2. **Replace** each value with a consistent placeholder (`[PERSON_1]`) or a realistic fake value (`Avery Whitfield`), on your machine.
